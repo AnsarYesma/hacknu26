@@ -1,0 +1,10 @@
+torch
+numpy
+pandas
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+openai
+python-multipart
+python-dotenv

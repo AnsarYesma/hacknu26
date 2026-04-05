@@ -1,0 +1,43 @@
+{
+  "active_cols": [
+    "TP2",
+    "TP3",
+    "H1",
+    "DV_pressure",
+    "Reservoirs",
+    "Oil_temperature"
+  ],
+  "mean": {
+    "TP2": 0.8986314117142956,
+    "TP3": 9.010277649230366,
+    "H1": 8.0840483733808,
+    "DV_pressure": -0.002338613665578479,
+    "Reservoirs": 9.01124056165332,
+    "Oil_temperature": 58.745537015063114
+  },
+  "std": {
+    "TP2": 2.76894950579227,
+    "TP3": 0.5984473038186593,
+    "H1": 2.7534926967654854,
+    "DV_pressure": 0.1507163223373774,
+    "Reservoirs": 0.5977635625399101,
+    "Oil_temperature": 5.8950265029637725
+  },
+  "thresholds": {
+    "recon": 1.7411611080169678,
+    "pred": 3.2061307430267334,
+    "combined": 3.466771125793457
+  },
+  "hyperparams": {
+    "window_size": 60,
+    "horizon": 30,
+    "hidden_dim": 64,
+    "latent_dim": 16,
+    "n_layers": 2,
+    "ema_alpha": 0.1,
+    "recon_weight": 0.5,
+    "pred_weight": 0.5,
+    "alert_m": 3,
+    "alert_n": 5
+  }
+}
